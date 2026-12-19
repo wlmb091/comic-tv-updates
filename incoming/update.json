@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "applicationId": "com.pelican.comictv",
+  "versionCode": 106,
+  "versionName": "1.4.32",
+  "minSdk": 26,
+  "sizeBytes": 96000165,
+  "sha256": "864a824ec42462293773debcf5d6653508c7b7e00557202e11b7964ce42a8030",
+  "apkUrl": "https://github.com/wlmb091/comic-tv-updates/releases/download/v1.4.32/Comic-TV-1.4.32.apk",
+  "notes": "# Comic TV 1.4.32 · código 106\n\nVersão que junta tudo o que foi feito desde a 1.4.31 (novembro e dezembro de 2026).\n\n**Visual**\n- Visual único: os temas, as cenas de fundo e as chaves de estilo saíram. Fundos com desfoque e escurecimento iguais em todas as telas.\n- Tela de escolha com as capas e o fundo do item recente de cada área (Comics, TV e Jogos), menu ao apertar ↑ e TV em foco ao abrir.\n- Transições animadas entre a tela de escolha e as áreas, entre as abas, ao abrir um título e o player, com uma chave só para desligar.\n- Capas e fundos sempre na melhor qualidade para o tamanho da tela; capas dos Comics até 1000×1500.\n- Configurações em cartões, com prévia.\n\n**TV (filmes, séries e animes)**\n- Artes, logos e elenco do TMDB e do Fanart, classificação indicativa e nota IMDb nas capas, botões de vidro fosco.\n- Catálogo em Grade e Lista, coluna de atalhos por letra, ano, nota e gênero, filtro de áudio original e dual áudio.\n- Busca única do app, com sugestões enquanto digita e aba Torrents (Pirate Bay, Knaben e Nyaa).\n- Próximo episódio, pular abertura e resumo, créditos e aviso de cena pós-créditos nos filmes; continuar ou começar do início.\n- Textos da página do título somem 5 s depois que o trailer começa (com chave).\n- TV ao vivo (IPTV), tradução de legendas e de quadrinhos, filtro 3D vermelho/ciano, tela dividida e PiP.\n- Bloqueio de conteúdo adulto.\n\n**Comics e Jogos**\n- Pilha de capas e logo no destaque dos Comics; Novidades e Catálogo em Lista.\n- Jogos via libretro com cartuchos e caixas 3D, destaque com pilha, fundo e logo (chaves SteamGridDB/IGDB opcionais).\n- Deslize no touchpad do leitor vira a página.\n\n**Navegador e celular**\n- Navegador novo, com magnet e vídeos do site abertos no player do Comic TV e identificação de vídeos externos.\n- Celular entra direto, sem QR, pela rede da casa.\n\n**Testado** só na Mi Box (versão .dev). Projetor e iPhone não foram testados.\n"
+}
